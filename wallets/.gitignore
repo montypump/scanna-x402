@@ -1,0 +1,6 @@
+# Ignore all wallet files (contain private keys)
+*.json
+
+# Keep this directory structure
+!.gitignore
+!README.md

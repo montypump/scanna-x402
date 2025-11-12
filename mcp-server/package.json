@@ -1,0 +1,26 @@
+{
+  "name": "@scanna/mcp-server",
+  "version": "1.0.0",
+  "description": "MCP server for Scanna x402 - enables AI agents to pay for consumer intent data using x402 on Solana",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "tsx src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "keywords": ["mcp", "x402", "solana", "scanna", "ai-agents", "intent-data"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.2",
+    "@solana/web3.js": "^1.95.8",
+    "bs58": "^6.0.0",
+    "x402-fetch": "^0.7.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "tsx": "^4.7.0",
+    "typescript": "^5.3.3"
+  }
+}

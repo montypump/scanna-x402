@@ -1,0 +1,103 @@
+{
+  "name": "scanna-x402",
+  "version": "1.0.0",
+  "private": true,
+  "displayName": "Scanna x402",
+  "description": "Production-ready x402 payment facilitator enabling AI agents to autonomously pay for APIs with USDC micropayments on Solana. Integrates Coinbase CDP, Switchboard Oracles, and Model Context Protocol for seamless agent-to-agent commerce.",
+  "author": "Scanna x402 Contributors",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/montypump/scanna-x402.git"
+  },
+  "homepage": "https://github.com/montypump/scanna-x402#readme",
+  "bugs": {
+    "url": "https://github.com/montypump/scanna-x402/issues"
+  },
+  "usecase": "AI Payments, Consumer Intent Data, Autonomous Agent Commerce",
+  "keywords": [
+    "solana",
+    "x402",
+    "mcp",
+    "ai-agents",
+    "autonomous-agents",
+    "micropayments",
+    "usdc",
+    "payment-protocol",
+    "claude-desktop",
+    "model-context-protocol",
+    "scanna",
+    "consumer-intent",
+    "coinbase-cdp",
+    "switchboard",
+    "agent-payments",
+    "web3",
+    "nextjs"
+  ],
+  "create-solana-dapp": {
+    "instructions": [
+      "Install dependencies:",
+      "+{pm} install",
+      "Start dev server:",
+      "+{pm} dev"
+    ],
+    "rename": {
+      "project-name": {
+        "to": "{{name}}",
+        "paths": [
+          "README.md",
+          "src"
+        ]
+      }
+    }
+  },
+  "scripts": {
+    "dev": "cross-env PORT=3001 next dev",
+    "build": "next build",
+    "build:offline": "cross-env NEXT_TELEMETRY_DISABLED=1 next build",
+    "start": "next start",
+    "lint": "eslint",
+    "validate:env": "tsx scripts/validate-env.ts",
+    "wallet:setup": "bash scripts/setup-wallet.sh",
+    "wallet:create": "tsx scripts/wallet-create.ts",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:db": "tsx scripts/test-supabase.ts"
+  },
+  "dependencies": {
+    "@coinbase/cdp-sdk": "^1.38.5",
+    "@faker-js/faker": "^10.1.0",
+    "@fontsource/geist-mono": "^5.2.7",
+    "@fontsource/geist-sans": "^5.2.5",
+    "@solana/signers": "^2.3.0",
+    "@solana/spl-token": "^0.4.14",
+    "@solana/web3.js": "^1.98.4",
+    "@supabase/supabase-js": "^2.39.0",
+    "@switchboard-xyz/on-demand": "^3.2.0",
+    "bs58": "^6.0.0",
+    "next": "16.0.0",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "tweetnacl": "^1.0.3",
+    "viem": "^2.38.5",
+    "x402": "0.7.1",
+    "x402-next": "^0.7.1",
+    "yaml": "^2.8.1",
+    "zod": "^4.1.12"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "cross-env": "^7.0.3",
+    "dotenv": "^17.2.3",
+    "dotenv-expand": "^12.0.3",
+    "eslint": "^9",
+    "eslint-config-next": "16.0.0",
+    "tailwindcss": "^4",
+    "tsx": "^4.7.0",
+    "typescript": "^5",
+    "vitest": "^4.0.8"
+  }
+}
